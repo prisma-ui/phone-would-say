@@ -9,7 +9,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "You check me 96 times a day and still ask where your time went — I am not the distraction, I am the receipt.";
+  "You check me 96 times a day, then ask where the day went — I am not the distraction, I am the receipt.";
 
 const outputDir = process.argv[3] ?? "/output";
 
